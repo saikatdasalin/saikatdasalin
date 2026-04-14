@@ -1,5 +1,5 @@
-<h1 align="center">Hi there, I'm Saikat Das 👋</h1>
-<h3 align="center">A passionate React Developer from India</h3>
+<h1 align="center">Hi there, I'm Saikat Das Alin 👋</h1>
+<h3 align="center">A passionate React Developer</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=61DAFB&center=true&vCenter=true&width=500&lines=React+Developer;Frontend+Enthusiast;JavaScript+Lover;Always+Learning+New+Things" alt="Typing SVG" />
@@ -66,7 +66,8 @@ I'm a dedicated **Frontend Developer** specializing in building modern, scalable
 ### 🌐 Connect with Me
 
 <p align="center">
-  <a href="https://linkedin.com/in/saikatdasalin"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/saikat-das-alin"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://saikatdasalin.netlify.app"><img src="https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" /></a>
   <a href="https://twitter.com/saikatdasalin"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
   <a href="mailto:saikatdasalin@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
